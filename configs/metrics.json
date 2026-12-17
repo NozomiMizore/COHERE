@@ -1,0 +1,15 @@
+{
+  "pearson_delta": "PDCorr",
+  "mse": "MSE",
+  "mae": "MAE",
+  "discrimination_score_l1": "PDS_L1",
+  "discrimination_score_l2": "PDS_L2",
+  "discrimination_score_cosine": "PDS_cos",
+  "overlap_at_N": "DEOver",
+  "precision_at_N": "DEPrec",
+  "de_direction_match": "DirAgr",
+  "de_spearman_lfc_sig": "LFCSpear",
+  "roc_auc": "AUROC",
+  "pr_auc": "AUPRC",
+  "de_spearman_sig": "ES"
+}

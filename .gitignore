@@ -1,0 +1,36 @@
+# Python bytecode, tool caches, and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+/htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Local environments
+.venv/
+/venv/
+.env
+.env.*
+!.env.example
+
+# Local benchmark inputs and run outputs
+/data/
+/observations/
+/queries/
+/work/
+/results/
+*.h5ad
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

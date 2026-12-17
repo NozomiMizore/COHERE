@@ -1,0 +1,42 @@
+{
+  "empirical_candidates": [2000, 4000, 6000, 8000],
+  "shrinkage_candidates": [250, 1000, 2000, 4000],
+  "datasets": {
+    "pbmc": {
+      "paper_updates": {"empirical": 2000, "identity": 2000, "shrinkage": 2000},
+      "empirical_fold_updates": 2000,
+      "identity_candidates": [2000, 4000, 6000, 8000],
+      "control": "PBS"
+    },
+    "nadig": {
+      "paper_updates": {"empirical": 4000, "identity": 2000, "shrinkage": 1000},
+      "empirical_fold_updates": 4000,
+      "identity_candidates": [2000, 4000, 6000, 8000],
+      "control": "non-targeting"
+    },
+    "sciplex3": {
+      "paper_updates": {"empirical": 4000, "identity": 2000, "shrinkage": 1000},
+      "empirical_fold_updates": 4000,
+      "identity_candidates": [2000],
+      "control": "control"
+    },
+    "frangieh21": {
+      "paper_updates": {"empirical": 2000, "identity": 2000, "shrinkage": 4000},
+      "empirical_fold_updates": 2000,
+      "identity_candidates": [2000],
+      "control": "control"
+    },
+    "op3": {
+      "paper_updates": {"empirical": 2000, "identity": 2000, "shrinkage": 2000},
+      "empirical_fold_updates": 2000,
+      "identity_candidates": [2000],
+      "control": "Dimethyl Sulfoxide"
+    },
+    "mcfaline": {
+      "paper_updates": {"empirical": 4000, "identity": 2000, "shrinkage": 250},
+      "empirical_fold_updates": 4000,
+      "identity_candidates": [2000],
+      "control": "control"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "seed": 42,
+  "device": "cuda:0",
+  "representation": {
+    "log_expression_scale": 10.0,
+    "basis_dimension": 128,
+    "max_mixing_rank": 32,
+    "min_panel_size": 3,
+    "quantile_grid_size": 32,
+    "quantile_indices": [7, 15, 23, 28, 31],
+    "huber_delta": 1.5,
+    "occurrence_floor_epsilon": 1e-6,
+    "occurrence_logit_epsilon": 0.0001
+  },
+  "realization": {
+    "expression_cap": 1.5,
+    "bound_epsilon": 1e-6,
+    "bisection_steps": 100,
+    "positive_logit_limit": 30,
+    "positive_floor_fraction": 0.0001,
+    "positive_floor_minimum": 1e-8
+  },
+  "adapter_optimizer": {
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "gradient_clip": 1.0,
+    "ema_decay": 0.995
+  },
+  "empirical": {
+    "folds": 10,
+    "geometry_temperature": 0.1,
+    "geometry_weight": 0.25,
+    "occurrence_bce_epsilon": 1e-5,
+    "loss_scale_floor": 1e-8
+  },
+  "identity": {
+    "hidden_widths": [64, 32],
+    "folds": 5,
+    "fold_updates": 2000,
+    "support_and_sign_weight": 0.025,
+    "residual_scale_floor": 0.0001
+  },
+  "shrinkage": {
+    "initial_alpha": 0.1,
+    "learning_rate": 0.01,
+    "batch_size": 64,
+    "gradient_clip": 1.0,
+    "target_scale_floor": 0.0001,
+    "cosine_epsilon": 1e-8
+  },
+  "ordering": {
+    "updates": 6000,
+    "batch_size": 8,
+    "hidden_width": 256,
+    "responder_states": 1,
+    "default_constructor_states": 3,
+    "token_dropout": 0.05,
+    "cohort_sizes": [64, 128, 256],
+    "external_cohort_size": 64,
+    "external_train_fraction": 0.9,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "gradient_clip": 0.5,
+    "gumbel_temperature": 1.0,
+    "prior_gumbel_scale": 2.0,
+    "sorted_loss_weight": 0.5,
+    "occupancy_loss_weight": 0.25,
+    "occupancy_smoothing": 0.05,
+    "occupancy_bce_epsilon": 0.0001,
+    "max_skipped_fraction": 0.01,
+    "mean_residual_tolerance": 2e-6,
+    "bisection_steps": 48,
+    "anchor_log_epsilon": 0.0001,
+    "occupancy_temperature": 0.25,
+    "initial_log_scale": -1.5,
+    "tiebreak_scale": 1e-6
+  },
+  "evaluation": {
+    "polars_threads": 2,
+    "external_de_threads_per_worker": 1
+  }
+}
